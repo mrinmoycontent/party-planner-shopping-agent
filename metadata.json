@@ -1,0 +1,6 @@
+{
+  "name": "Party Planner Shopping Agent",
+  "description": "AI-powered party planning and shopping assistant that calculates portions, enforces strict hard-budget limits, and generates categorized shopping lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
